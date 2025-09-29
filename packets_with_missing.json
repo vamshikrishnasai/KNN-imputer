@@ -1,0 +1,3052 @@
+[
+  {
+    "id": 1,
+    "langitude": null,
+    "longitude": 38.71,
+    "temperature": 22.18,
+    "pressure": 1036.75,
+    "ct": 13.08,
+    "ppm": 440.67,
+    "altitude": 220.47,
+    "axis": {
+      "x": -6.29,
+      "y": 2.77,
+      "z": 2.18
+    },
+    "rotation": {
+      "acc_x": -0.02,
+      "acc_y": -0.38,
+      "acc_z": 0.91
+    }
+  },
+  {
+    "id": 2,
+    "langitude": 17.93,
+    "longitude": 39.64,
+    "temperature": 32.3,
+    "pressure": 961.27,
+    "ct": 63.65,
+    "ppm": 701.62,
+    "altitude": null,
+    "axis": {
+      "x": 9.72,
+      "y": -4.0,
+      "z": -3.28
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": null,
+      "acc_z": -0.03
+    }
+  },
+  {
+    "id": 3,
+    "langitude": 12.17,
+    "longitude": 30.42,
+    "temperature": 39.91,
+    "pressure": 1049.91,
+    "ct": 66.32,
+    "ppm": 781.42,
+    "altitude": 408.71,
+    "axis": {
+      "x": 0.45,
+      "y": 2.32,
+      "z": 0.95
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": -0.66,
+      "acc_z": 0.79
+    }
+  },
+  {
+    "id": 4,
+    "langitude": 12.71,
+    "longitude": null,
+    "temperature": 36.75,
+    "pressure": 997.55,
+    "ct": null,
+    "ppm": 561.29,
+    "altitude": 225.01,
+    "axis": {
+      "x": 3.35,
+      "y": -4.07,
+      "z": 4.59
+    },
+    "rotation": {
+      "acc_x": -0.32,
+      "acc_y": -0.83,
+      "acc_z": 0.11
+    }
+  },
+  null,
+  {
+    "id": 6,
+    "langitude": 15.31,
+    "longitude": 30.06,
+    "temperature": 29.45,
+    "pressure": null,
+    "ct": 32.85,
+    "ppm": 751.69,
+    "altitude": 436.75,
+    "axis": {
+      "x": -4.03,
+      "y": -6.47,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": 0.82,
+      "acc_z": -0.21
+    }
+  },
+  {
+    "id": 7,
+    "langitude": 11.95,
+    "longitude": 37.29,
+    "temperature": 33.68,
+    "pressure": 1030.55,
+    "ct": 14.99,
+    "ppm": 702.65,
+    "altitude": null,
+    "axis": {
+      "x": -1.03,
+      "y": 8.07,
+      "z": 6.01
+    },
+    "rotation": {
+      "acc_x": -0.89,
+      "acc_y": null,
+      "acc_z": 0.72
+    }
+  },
+  {
+    "id": 8,
+    "langitude": 10.28,
+    "longitude": null,
+    "temperature": 25.2,
+    "pressure": null,
+    "ct": 41.65,
+    "ppm": 785.75,
+    "altitude": null,
+    "axis": {
+      "x": -0.35,
+      "y": -7.54,
+      "z": 4.42
+    },
+    "rotation": {
+      "acc_x": -0.95,
+      "acc_y": -0.21,
+      "acc_z": 0.58
+    }
+  },
+  {
+    "id": 9,
+    "langitude": null,
+    "longitude": 39.66,
+    "temperature": 30.99,
+    "pressure": 999.4,
+    "ct": 77.37,
+    "ppm": 721.97,
+    "altitude": 467.53,
+    "axis": {
+      "x": null,
+      "y": 2.52,
+      "z": -5.59
+    },
+    "rotation": {
+      "acc_x": 0.59,
+      "acc_y": 0.42,
+      "acc_z": null
+    }
+  },
+  {
+    "id": 10,
+    "langitude": null,
+    "longitude": null,
+    "temperature": 24.1,
+    "pressure": 992.86,
+    "ct": 57.96,
+    "ppm": 410.68,
+    "altitude": 480.63,
+    "axis": {
+      "x": null,
+      "y": -1.28,
+      "z": -8.9
+    },
+    "rotation": {
+      "acc_x": 0.93,
+      "acc_y": -0.65,
+      "acc_z": -0.16
+    }
+  },
+  {
+    "id": 11,
+    "langitude": null,
+    "longitude": 34.7,
+    "temperature": 37.8,
+    "pressure": 1044.27,
+    "ct": 79.6,
+    "ppm": 729.21,
+    "altitude": 273.63,
+    "axis": {
+      "x": -6.81,
+      "y": null,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": 0.11,
+      "acc_y": -0.35,
+      "acc_z": 0.83
+    }
+  },
+  {
+    "id": 12,
+    "langitude": 12.54,
+    "longitude": 36.53,
+    "temperature": 35.3,
+    "pressure": 950.08,
+    "ct": 50.9,
+    "ppm": 413.71,
+    "altitude": 227.0,
+    "axis": {
+      "x": 5.69,
+      "y": null,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": 0.21,
+      "acc_y": null,
+      "acc_z": -0.85
+    }
+  },
+  null,
+  {
+    "id": 14,
+    "langitude": null,
+    "longitude": 33.56,
+    "temperature": 28.62,
+    "pressure": 972.68,
+    "ct": 77.49,
+    "ppm": 493.42,
+    "altitude": null,
+    "axis": {
+      "x": 1.06,
+      "y": -5.37,
+      "z": -2.25
+    },
+    "rotation": {
+      "acc_x": 0.01,
+      "acc_y": -0.45,
+      "acc_z": null
+    }
+  },
+  null,
+  {
+    "id": 16,
+    "langitude": 17.51,
+    "longitude": 39.42,
+    "temperature": 37.03,
+    "pressure": 996.26,
+    "ct": 20.82,
+    "ppm": 422.19,
+    "altitude": null,
+    "axis": {
+      "x": null,
+      "y": -9.19,
+      "z": -9.77
+    },
+    "rotation": {
+      "acc_x": 0.76,
+      "acc_y": -0.66,
+      "acc_z": 0.56
+    }
+  },
+  {
+    "id": 17,
+    "langitude": 10.06,
+    "longitude": 33.62,
+    "temperature": 32.91,
+    "pressure": 953.77,
+    "ct": 9.63,
+    "ppm": 570.71,
+    "altitude": 158.09,
+    "axis": {
+      "x": null,
+      "y": 6.2,
+      "z": -5.61
+    },
+    "rotation": {
+      "acc_x": 0.78,
+      "acc_y": null,
+      "acc_z": -0.48
+    }
+  },
+  {
+    "id": 18,
+    "langitude": 10.24,
+    "longitude": 31.1,
+    "temperature": 39.15,
+    "pressure": 1015.85,
+    "ct": 34.03,
+    "ppm": 343.53,
+    "altitude": 150.85,
+    "axis": {
+      "x": null,
+      "y": 7.87,
+      "z": -9.14
+    },
+    "rotation": {
+      "acc_x": -0.05,
+      "acc_y": null,
+      "acc_z": 0.83
+    }
+  },
+  {
+    "id": 19,
+    "langitude": 15.82,
+    "longitude": 33.04,
+    "temperature": 33.64,
+    "pressure": 1025.03,
+    "ct": 56.13,
+    "ppm": 760.07,
+    "altitude": 371.0,
+    "axis": {
+      "x": -2.72,
+      "y": 4.31,
+      "z": 9.47
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": 0.23,
+      "acc_z": -0.82
+    }
+  },
+  {
+    "id": 20,
+    "langitude": 12.74,
+    "longitude": 35.42,
+    "temperature": 27.23,
+    "pressure": null,
+    "ct": 37.49,
+    "ppm": 752.91,
+    "altitude": 171.62,
+    "axis": {
+      "x": 6.66,
+      "y": -0.78,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": 0.04,
+      "acc_y": -0.87,
+      "acc_z": 0.98
+    }
+  },
+  null,
+  {
+    "id": 22,
+    "langitude": null,
+    "longitude": 33.93,
+    "temperature": 34.31,
+    "pressure": 967.14,
+    "ct": 95.73,
+    "ppm": 470.19,
+    "altitude": 284.55,
+    "axis": {
+      "x": 7.39,
+      "y": 4.52,
+      "z": 5.72
+    },
+    "rotation": {
+      "acc_x": 0.8,
+      "acc_y": 0.03,
+      "acc_z": 0.05
+    }
+  },
+  null,
+  {
+    "id": 24,
+    "langitude": 17.51,
+    "longitude": 33.3,
+    "temperature": 28.18,
+    "pressure": 1023.8,
+    "ct": 69.99,
+    "ppm": 511.41,
+    "altitude": null,
+    "axis": {
+      "x": -3.2,
+      "y": -4.06,
+      "z": 4.47
+    },
+    "rotation": {
+      "acc_x": -0.48,
+      "acc_y": 0.52,
+      "acc_z": -0.52
+    }
+  },
+  {
+    "id": 25,
+    "langitude": 17.11,
+    "longitude": 34.23,
+    "temperature": 26.22,
+    "pressure": 1044.3,
+    "ct": null,
+    "ppm": 332.81,
+    "altitude": 376.6,
+    "axis": {
+      "x": 5.26,
+      "y": 7.0,
+      "z": -6.94
+    },
+    "rotation": {
+      "acc_x": -1.0,
+      "acc_y": 0.68,
+      "acc_z": -0.56
+    }
+  },
+  null,
+  {
+    "id": 27,
+    "langitude": null,
+    "longitude": null,
+    "temperature": 39.67,
+    "pressure": null,
+    "ct": 47.35,
+    "ppm": 546.51,
+    "altitude": 339.95,
+    "axis": {
+      "x": 0.76,
+      "y": -8.19,
+      "z": -1.45
+    },
+    "rotation": {
+      "acc_x": 0.91,
+      "acc_y": 0.89,
+      "acc_z": 0.03
+    }
+  },
+  {
+    "id": 28,
+    "langitude": 13.53,
+    "longitude": 30.59,
+    "temperature": null,
+    "pressure": null,
+    "ct": null,
+    "ppm": 567.28,
+    "altitude": 262.02,
+    "axis": {
+      "x": -5.65,
+      "y": -6.63,
+      "z": 6.43
+    },
+    "rotation": {
+      "acc_x": -0.07,
+      "acc_y": 0.5,
+      "acc_z": 0.24
+    }
+  },
+  {
+    "id": 29,
+    "langitude": 10.01,
+    "longitude": null,
+    "temperature": 33.73,
+    "pressure": 974.76,
+    "ct": 60.01,
+    "ppm": 725.53,
+    "altitude": 368.56,
+    "axis": {
+      "x": -8.77,
+      "y": -7.66,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": 0.85,
+      "acc_z": -0.46
+    }
+  },
+  {
+    "id": 30,
+    "langitude": 12.08,
+    "longitude": 38.18,
+    "temperature": null,
+    "pressure": 1031.35,
+    "ct": 97.0,
+    "ppm": 346.61,
+    "altitude": 240.2,
+    "axis": {
+      "x": 2.49,
+      "y": null,
+      "z": -0.0
+    },
+    "rotation": {
+      "acc_x": 0.18,
+      "acc_y": 0.33,
+      "acc_z": null
+    }
+  },
+  {
+    "id": 31,
+    "langitude": 10.83,
+    "longitude": null,
+    "temperature": 24.42,
+    "pressure": 1016.96,
+    "ct": 62.67,
+    "ppm": 505.81,
+    "altitude": 388.52,
+    "axis": {
+      "x": -9.07,
+      "y": -8.16,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": 0.72,
+      "acc_y": -0.53,
+      "acc_z": 0.51
+    }
+  },
+  {
+    "id": 32,
+    "langitude": null,
+    "longitude": 34.23,
+    "temperature": 30.54,
+    "pressure": 1041.96,
+    "ct": 21.85,
+    "ppm": 459.25,
+    "altitude": null,
+    "axis": {
+      "x": 7.42,
+      "y": 1.33,
+      "z": 7.87
+    },
+    "rotation": {
+      "acc_x": 0.67,
+      "acc_y": -0.1,
+      "acc_z": 0.93
+    }
+  },
+  {
+    "id": 33,
+    "langitude": 12.72,
+    "longitude": null,
+    "temperature": 32.14,
+    "pressure": 1021.36,
+    "ct": 84.25,
+    "ppm": 719.03,
+    "altitude": 496.93,
+    "axis": {
+      "x": 1.83,
+      "y": null,
+      "z": 8.66
+    },
+    "rotation": {
+      "acc_x": 0.9,
+      "acc_y": -0.73,
+      "acc_z": null
+    }
+  },
+  {
+    "id": 34,
+    "langitude": 11.01,
+    "longitude": 34.22,
+    "temperature": 32.69,
+    "pressure": 966.27,
+    "ct": 35.3,
+    "ppm": 649.09,
+    "altitude": null,
+    "axis": {
+      "x": -5.72,
+      "y": 4.24,
+      "z": -0.93
+    },
+    "rotation": {
+      "acc_x": 0.24,
+      "acc_y": 0.8,
+      "acc_z": null
+    }
+  },
+  {
+    "id": 35,
+    "langitude": null,
+    "longitude": 30.94,
+    "temperature": 20.39,
+    "pressure": 1002.93,
+    "ct": null,
+    "ppm": null,
+    "altitude": 233.0,
+    "axis": {
+      "x": 0.04,
+      "y": -6.85,
+      "z": 0.65
+    },
+    "rotation": {
+      "acc_x": 0.26,
+      "acc_y": 0.08,
+      "acc_z": -0.75
+    }
+  },
+  {
+    "id": 36,
+    "langitude": null,
+    "longitude": 30.32,
+    "temperature": 20.78,
+    "pressure": 1037.14,
+    "ct": 37.07,
+    "ppm": 466.66,
+    "altitude": 414.06,
+    "axis": {
+      "x": 8.49,
+      "y": 3.12,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": 0.53,
+      "acc_y": -0.89,
+      "acc_z": 0.95
+    }
+  },
+  {
+    "id": 37,
+    "langitude": null,
+    "longitude": 38.8,
+    "temperature": 25.18,
+    "pressure": 967.23,
+    "ct": 96.62,
+    "ppm": 506.0,
+    "altitude": 461.3,
+    "axis": {
+      "x": -9.82,
+      "y": 5.82,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": -0.63,
+      "acc_y": 0.63,
+      "acc_z": -0.79
+    }
+  },
+  {
+    "id": 38,
+    "langitude": 18.83,
+    "longitude": 38.87,
+    "temperature": 32.51,
+    "pressure": 965.08,
+    "ct": null,
+    "ppm": 407.47,
+    "altitude": 115.14,
+    "axis": {
+      "x": null,
+      "y": 1.39,
+      "z": 8.14
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": -0.06,
+      "acc_z": 0.93
+    }
+  },
+  {
+    "id": 39,
+    "langitude": 12.36,
+    "longitude": 35.11,
+    "temperature": 20.77,
+    "pressure": 1009.54,
+    "ct": 57.01,
+    "ppm": 416.72,
+    "altitude": 275.74,
+    "axis": {
+      "x": -4.4,
+      "y": -9.79,
+      "z": -7.19
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": -0.17,
+      "acc_z": 0.49
+    }
+  },
+  {
+    "id": 40,
+    "langitude": 13.32,
+    "longitude": 35.38,
+    "temperature": null,
+    "pressure": 1008.75,
+    "ct": null,
+    "ppm": 457.42,
+    "altitude": 496.77,
+    "axis": {
+      "x": -5.21,
+      "y": null,
+      "z": -2.71
+    },
+    "rotation": {
+      "acc_x": 0.15,
+      "acc_y": 0.93,
+      "acc_z": 0.12
+    }
+  },
+  {
+    "id": 41,
+    "langitude": 13.79,
+    "longitude": 39.76,
+    "temperature": 28.24,
+    "pressure": 977.9,
+    "ct": 71.71,
+    "ppm": 355.9,
+    "altitude": null,
+    "axis": {
+      "x": 9.01,
+      "y": 6.64,
+      "z": -8.86
+    },
+    "rotation": {
+      "acc_x": -0.99,
+      "acc_y": 0.36,
+      "acc_z": 0.95
+    }
+  },
+  {
+    "id": 42,
+    "langitude": 12.91,
+    "longitude": 39.77,
+    "temperature": 32.91,
+    "pressure": 978.79,
+    "ct": 79.07,
+    "ppm": 671.91,
+    "altitude": 129.92,
+    "axis": {
+      "x": -3.52,
+      "y": 1.32,
+      "z": 0.85
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": 0.43,
+      "acc_z": 0.57
+    }
+  },
+  {
+    "id": 43,
+    "langitude": 16.26,
+    "longitude": 31.64,
+    "temperature": 39.23,
+    "pressure": null,
+    "ct": 8.78,
+    "ppm": 363.18,
+    "altitude": null,
+    "axis": {
+      "x": null,
+      "y": -1.94,
+      "z": -3.92
+    },
+    "rotation": {
+      "acc_x": 0.67,
+      "acc_y": 0.18,
+      "acc_z": 0.06
+    }
+  },
+  {
+    "id": 44,
+    "langitude": 11.58,
+    "longitude": 39.46,
+    "temperature": 30.11,
+    "pressure": null,
+    "ct": null,
+    "ppm": 630.77,
+    "altitude": 291.35,
+    "axis": {
+      "x": 9.82,
+      "y": null,
+      "z": -2.29
+    },
+    "rotation": {
+      "acc_x": 0.17,
+      "acc_y": 0.38,
+      "acc_z": 0.15
+    }
+  },
+  {
+    "id": 45,
+    "langitude": 11.59,
+    "longitude": null,
+    "temperature": 21.89,
+    "pressure": null,
+    "ct": 49.09,
+    "ppm": null,
+    "altitude": 386.9,
+    "axis": {
+      "x": 8.43,
+      "y": 5.22,
+      "z": -4.09
+    },
+    "rotation": {
+      "acc_x": 0.37,
+      "acc_y": 0.78,
+      "acc_z": -0.82
+    }
+  },
+  {
+    "id": 46,
+    "langitude": 15.84,
+    "longitude": 35.84,
+    "temperature": null,
+    "pressure": 965.01,
+    "ct": 96.1,
+    "ppm": 426.19,
+    "altitude": 488.83,
+    "axis": {
+      "x": -4.11,
+      "y": -2.26,
+      "z": -7.46
+    },
+    "rotation": {
+      "acc_x": 0.01,
+      "acc_y": 0.16,
+      "acc_z": 0.1
+    }
+  },
+  {
+    "id": 47,
+    "langitude": null,
+    "longitude": 37.39,
+    "temperature": 25.12,
+    "pressure": 976.87,
+    "ct": 64.38,
+    "ppm": 315.88,
+    "altitude": 411.53,
+    "axis": {
+      "x": null,
+      "y": null,
+      "z": 4.63
+    },
+    "rotation": {
+      "acc_x": -0.35,
+      "acc_y": 0.23,
+      "acc_z": -0.38
+    }
+  },
+  {
+    "id": 48,
+    "langitude": null,
+    "longitude": 34.81,
+    "temperature": 30.29,
+    "pressure": 959.19,
+    "ct": 28.95,
+    "ppm": null,
+    "altitude": 433.97,
+    "axis": {
+      "x": null,
+      "y": -7.22,
+      "z": 5.42
+    },
+    "rotation": {
+      "acc_x": -0.39,
+      "acc_y": -0.53,
+      "acc_z": -0.2
+    }
+  },
+  null,
+  {
+    "id": 50,
+    "langitude": 18.13,
+    "longitude": 33.89,
+    "temperature": null,
+    "pressure": 972.98,
+    "ct": 63.34,
+    "ppm": 444.79,
+    "altitude": null,
+    "axis": {
+      "x": -2.8,
+      "y": null,
+      "z": 3.27
+    },
+    "rotation": {
+      "acc_x": -0.58,
+      "acc_y": 0.56,
+      "acc_z": -0.41
+    }
+  },
+  {
+    "id": 51,
+    "langitude": 11.28,
+    "longitude": 30.28,
+    "temperature": 21.34,
+    "pressure": null,
+    "ct": 10.59,
+    "ppm": null,
+    "altitude": 147.98,
+    "axis": {
+      "x": -6.22,
+      "y": -8.81,
+      "z": -6.97
+    },
+    "rotation": {
+      "acc_x": -0.7,
+      "acc_y": -0.93,
+      "acc_z": -0.37
+    }
+  },
+  {
+    "id": 52,
+    "langitude": 18.81,
+    "longitude": 32.5,
+    "temperature": null,
+    "pressure": 1018.98,
+    "ct": 84.62,
+    "ppm": 687.52,
+    "altitude": 431.82,
+    "axis": {
+      "x": 9.9,
+      "y": -3.3,
+      "z": -0.35
+    },
+    "rotation": {
+      "acc_x": -0.46,
+      "acc_y": 0.72,
+      "acc_z": null
+    }
+  },
+  {
+    "id": 53,
+    "langitude": 17.73,
+    "longitude": 35.6,
+    "temperature": 36.27,
+    "pressure": null,
+    "ct": 35.15,
+    "ppm": 612.82,
+    "altitude": 282.31,
+    "axis": {
+      "x": -5.37,
+      "y": -5.45,
+      "z": 4.67
+    },
+    "rotation": {
+      "acc_x": 0.92,
+      "acc_y": -0.28,
+      "acc_z": -0.29
+    }
+  },
+  {
+    "id": 54,
+    "langitude": 19.27,
+    "longitude": 32.95,
+    "temperature": 33.43,
+    "pressure": 988.55,
+    "ct": 72.85,
+    "ppm": 524.72,
+    "altitude": 491.26,
+    "axis": {
+      "x": -1.13,
+      "y": null,
+      "z": -4.62
+    },
+    "rotation": {
+      "acc_x": -0.03,
+      "acc_y": -0.33,
+      "acc_z": 0.38
+    }
+  },
+  {
+    "id": 55,
+    "langitude": 12.59,
+    "longitude": null,
+    "temperature": 32.14,
+    "pressure": 988.67,
+    "ct": 72.05,
+    "ppm": 343.22,
+    "altitude": 291.52,
+    "axis": {
+      "x": 5.88,
+      "y": -9.92,
+      "z": 5.84
+    },
+    "rotation": {
+      "acc_x": -0.86,
+      "acc_y": -0.75,
+      "acc_z": 0.27
+    }
+  },
+  {
+    "id": 56,
+    "langitude": 14.48,
+    "longitude": 33.47,
+    "temperature": 27.85,
+    "pressure": 1003.97,
+    "ct": 97.11,
+    "ppm": 544.68,
+    "altitude": null,
+    "axis": {
+      "x": 3.65,
+      "y": -4.58,
+      "z": -5.92
+    },
+    "rotation": {
+      "acc_x": 0.55,
+      "acc_y": 0.22,
+      "acc_z": 0.88
+    }
+  },
+  {
+    "id": 57,
+    "langitude": 18.81,
+    "longitude": 32.97,
+    "temperature": 22.23,
+    "pressure": 1019.21,
+    "ct": null,
+    "ppm": 516.52,
+    "altitude": 438.4,
+    "axis": {
+      "x": 5.75,
+      "y": 5.93,
+      "z": -4.06
+    },
+    "rotation": {
+      "acc_x": 0.47,
+      "acc_y": null,
+      "acc_z": -0.19
+    }
+  },
+  null,
+  {
+    "id": 59,
+    "langitude": 19.93,
+    "longitude": 33.15,
+    "temperature": 20.96,
+    "pressure": 1038.67,
+    "ct": null,
+    "ppm": 714.55,
+    "altitude": null,
+    "axis": {
+      "x": 9.63,
+      "y": -4.53,
+      "z": 5.24
+    },
+    "rotation": {
+      "acc_x": 0.02,
+      "acc_y": null,
+      "acc_z": -0.75
+    }
+  },
+  {
+    "id": 60,
+    "langitude": 10.83,
+    "longitude": 39.43,
+    "temperature": 27.12,
+    "pressure": 1025.6,
+    "ct": 71.39,
+    "ppm": 406.86,
+    "altitude": 206.65,
+    "axis": {
+      "x": 8.41,
+      "y": -9.97,
+      "z": 7.36
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": 0.69,
+      "acc_z": -0.63
+    }
+  },
+  {
+    "id": 61,
+    "langitude": 12.17,
+    "longitude": 32.58,
+    "temperature": 35.89,
+    "pressure": null,
+    "ct": 93.47,
+    "ppm": 739.51,
+    "altitude": 452.65,
+    "axis": {
+      "x": -4.46,
+      "y": -8.09,
+      "z": -3.94
+    },
+    "rotation": {
+      "acc_x": -0.15,
+      "acc_y": -0.24,
+      "acc_z": 0.42
+    }
+  },
+  null,
+  {
+    "id": 63,
+    "langitude": 12.99,
+    "longitude": null,
+    "temperature": 32.43,
+    "pressure": null,
+    "ct": 41.26,
+    "ppm": 783.16,
+    "altitude": 215.39,
+    "axis": {
+      "x": 7.87,
+      "y": 3.91,
+      "z": -4.29
+    },
+    "rotation": {
+      "acc_x": -0.54,
+      "acc_y": null,
+      "acc_z": -0.85
+    }
+  },
+  {
+    "id": 64,
+    "langitude": 17.34,
+    "longitude": 33.95,
+    "temperature": 33.65,
+    "pressure": 959.14,
+    "ct": 83.13,
+    "ppm": 727.04,
+    "altitude": null,
+    "axis": {
+      "x": null,
+      "y": null,
+      "z": 3.46
+    },
+    "rotation": {
+      "acc_x": -0.98,
+      "acc_y": -0.72,
+      "acc_z": -0.32
+    }
+  },
+  null,
+  {
+    "id": 66,
+    "langitude": 15.84,
+    "longitude": 38.33,
+    "temperature": 25.54,
+    "pressure": 1039.3,
+    "ct": 18.19,
+    "ppm": 709.65,
+    "altitude": 428.83,
+    "axis": {
+      "x": null,
+      "y": -3.58,
+      "z": 9.05
+    },
+    "rotation": {
+      "acc_x": -0.97,
+      "acc_y": -0.4,
+      "acc_z": 0.98
+    }
+  },
+  {
+    "id": 67,
+    "langitude": 18.86,
+    "longitude": 30.78,
+    "temperature": 34.0,
+    "pressure": 999.94,
+    "ct": 35.49,
+    "ppm": 607.72,
+    "altitude": 373.53,
+    "axis": {
+      "x": -2.34,
+      "y": null,
+      "z": -8.61
+    },
+    "rotation": {
+      "acc_x": 0.02,
+      "acc_y": -0.78,
+      "acc_z": -0.03
+    }
+  },
+  {
+    "id": 68,
+    "langitude": 10.45,
+    "longitude": 35.31,
+    "temperature": 31.47,
+    "pressure": null,
+    "ct": 57.27,
+    "ppm": 437.11,
+    "altitude": 265.55,
+    "axis": {
+      "x": -3.8,
+      "y": 7.23,
+      "z": -0.45
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": null,
+      "acc_z": -0.04
+    }
+  },
+  {
+    "id": 69,
+    "langitude": null,
+    "longitude": null,
+    "temperature": 25.84,
+    "pressure": 1046.72,
+    "ct": 37.64,
+    "ppm": 505.81,
+    "altitude": 122.99,
+    "axis": {
+      "x": -4.06,
+      "y": 6.92,
+      "z": -8.11
+    },
+    "rotation": {
+      "acc_x": 0.83,
+      "acc_y": -0.21,
+      "acc_z": -0.81
+    }
+  },
+  {
+    "id": 70,
+    "langitude": 15.72,
+    "longitude": 30.85,
+    "temperature": 28.45,
+    "pressure": 981.41,
+    "ct": 70.75,
+    "ppm": 550.77,
+    "altitude": 150.18,
+    "axis": {
+      "x": 8.96,
+      "y": 4.85,
+      "z": -1.65
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": -0.68,
+      "acc_z": -0.47
+    }
+  },
+  {
+    "id": 71,
+    "langitude": 15.98,
+    "longitude": 32.13,
+    "temperature": 24.25,
+    "pressure": 962.64,
+    "ct": 38.45,
+    "ppm": 414.7,
+    "altitude": 372.15,
+    "axis": {
+      "x": -9.13,
+      "y": -8.56,
+      "z": 8.77
+    },
+    "rotation": {
+      "acc_x": 0.46,
+      "acc_y": null,
+      "acc_z": -0.95
+    }
+  },
+  null,
+  {
+    "id": 73,
+    "langitude": 12.74,
+    "longitude": null,
+    "temperature": 38.66,
+    "pressure": 1039.54,
+    "ct": 94.92,
+    "ppm": 629.3,
+    "altitude": 292.51,
+    "axis": {
+      "x": -9.41,
+      "y": 0.2,
+      "z": -7.8
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": 0.27,
+      "acc_z": -0.33
+    }
+  },
+  {
+    "id": 74,
+    "langitude": 14.64,
+    "longitude": 31.24,
+    "temperature": 24.7,
+    "pressure": null,
+    "ct": 58.57,
+    "ppm": 328.59,
+    "altitude": 208.22,
+    "axis": {
+      "x": -5.1,
+      "y": 0.45,
+      "z": -6.27
+    },
+    "rotation": {
+      "acc_x": -0.27,
+      "acc_y": 0.33,
+      "acc_z": 0.65
+    }
+  },
+  null,
+  null,
+  {
+    "id": 77,
+    "langitude": 12.07,
+    "longitude": 37.31,
+    "temperature": 31.89,
+    "pressure": 986.87,
+    "ct": 94.38,
+    "ppm": 646.21,
+    "altitude": 362.52,
+    "axis": {
+      "x": -1.65,
+      "y": null,
+      "z": -5.07
+    },
+    "rotation": {
+      "acc_x": -0.38,
+      "acc_y": 0.33,
+      "acc_z": -0.42
+    }
+  },
+  {
+    "id": 78,
+    "langitude": null,
+    "longitude": 30.68,
+    "temperature": 29.25,
+    "pressure": 997.41,
+    "ct": 3.76,
+    "ppm": 665.11,
+    "altitude": 260.58,
+    "axis": {
+      "x": null,
+      "y": 7.7,
+      "z": 1.04
+    },
+    "rotation": {
+      "acc_x": -0.62,
+      "acc_y": -0.38,
+      "acc_z": -0.02
+    }
+  },
+  {
+    "id": 79,
+    "langitude": 11.78,
+    "longitude": null,
+    "temperature": 37.75,
+    "pressure": 1032.31,
+    "ct": 61.7,
+    "ppm": 629.88,
+    "altitude": 246.8,
+    "axis": {
+      "x": 4.21,
+      "y": -5.33,
+      "z": 6.29
+    },
+    "rotation": {
+      "acc_x": -0.87,
+      "acc_y": -0.79,
+      "acc_z": 0.89
+    }
+  },
+  null,
+  null,
+  {
+    "id": 82,
+    "langitude": 15.04,
+    "longitude": 33.18,
+    "temperature": 36.87,
+    "pressure": 1001.41,
+    "ct": null,
+    "ppm": 412.9,
+    "altitude": 257.83,
+    "axis": {
+      "x": 5.63,
+      "y": -8.23,
+      "z": 1.76
+    },
+    "rotation": {
+      "acc_x": 0.55,
+      "acc_y": -0.79,
+      "acc_z": -0.29
+    }
+  },
+  {
+    "id": 83,
+    "langitude": 10.32,
+    "longitude": 38.4,
+    "temperature": 28.33,
+    "pressure": 997.32,
+    "ct": 67.82,
+    "ppm": 598.94,
+    "altitude": 171.28,
+    "axis": {
+      "x": 4.85,
+      "y": 8.76,
+      "z": -5.96
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": 0.86,
+      "acc_z": -0.94
+    }
+  },
+  null,
+  {
+    "id": 85,
+    "langitude": 14.22,
+    "longitude": 36.01,
+    "temperature": 24.97,
+    "pressure": 1021.53,
+    "ct": 53.77,
+    "ppm": 712.48,
+    "altitude": 459.33,
+    "axis": {
+      "x": -7.58,
+      "y": null,
+      "z": 9.77
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": -0.09,
+      "acc_z": 0.97
+    }
+  },
+  null,
+  null,
+  {
+    "id": 88,
+    "langitude": 13.14,
+    "longitude": 36.17,
+    "temperature": null,
+    "pressure": 978.0,
+    "ct": null,
+    "ppm": null,
+    "altitude": 409.4,
+    "axis": {
+      "x": -7.14,
+      "y": 7.77,
+      "z": -6.51
+    },
+    "rotation": {
+      "acc_x": -0.79,
+      "acc_y": -0.7,
+      "acc_z": 0.69
+    }
+  },
+  {
+    "id": 89,
+    "langitude": 18.94,
+    "longitude": null,
+    "temperature": 22.77,
+    "pressure": 987.58,
+    "ct": 94.06,
+    "ppm": null,
+    "altitude": 223.55,
+    "axis": {
+      "x": 6.31,
+      "y": -8.44,
+      "z": 7.89
+    },
+    "rotation": {
+      "acc_x": 0.4,
+      "acc_y": -0.16,
+      "acc_z": 0.47
+    }
+  },
+  {
+    "id": 90,
+    "langitude": 15.21,
+    "longitude": 30.57,
+    "temperature": 30.71,
+    "pressure": 986.61,
+    "ct": 18.46,
+    "ppm": 787.86,
+    "altitude": 149.9,
+    "axis": {
+      "x": 6.73,
+      "y": null,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": 0.26,
+      "acc_y": 0.64,
+      "acc_z": -0.76
+    }
+  },
+  {
+    "id": 91,
+    "langitude": null,
+    "longitude": 31.99,
+    "temperature": 26.59,
+    "pressure": 950.75,
+    "ct": 68.55,
+    "ppm": 468.69,
+    "altitude": 168.47,
+    "axis": {
+      "x": -7.09,
+      "y": -8.55,
+      "z": -3.36
+    },
+    "rotation": {
+      "acc_x": -0.76,
+      "acc_y": 0.71,
+      "acc_z": -0.46
+    }
+  },
+  {
+    "id": 92,
+    "langitude": 11.8,
+    "longitude": null,
+    "temperature": 22.03,
+    "pressure": 991.1,
+    "ct": 40.83,
+    "ppm": 305.58,
+    "altitude": 140.42,
+    "axis": {
+      "x": null,
+      "y": -6.89,
+      "z": -8.38
+    },
+    "rotation": {
+      "acc_x": -0.4,
+      "acc_y": -0.41,
+      "acc_z": 0.39
+    }
+  },
+  {
+    "id": 93,
+    "langitude": null,
+    "longitude": 36.76,
+    "temperature": 31.35,
+    "pressure": 1017.96,
+    "ct": 70.68,
+    "ppm": 721.31,
+    "altitude": 363.18,
+    "axis": {
+      "x": -6.11,
+      "y": 1.71,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": -0.35,
+      "acc_y": null,
+      "acc_z": -0.3
+    }
+  },
+  {
+    "id": 94,
+    "langitude": 11.81,
+    "longitude": 36.28,
+    "temperature": null,
+    "pressure": 986.44,
+    "ct": 75.13,
+    "ppm": 597.14,
+    "altitude": 265.95,
+    "axis": {
+      "x": 5.56,
+      "y": 1.33,
+      "z": -5.57
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": -0.74,
+      "acc_z": 0.78
+    }
+  },
+  {
+    "id": 95,
+    "langitude": 11.39,
+    "longitude": 36.62,
+    "temperature": 29.87,
+    "pressure": 1031.84,
+    "ct": 6.79,
+    "ppm": null,
+    "altitude": 422.06,
+    "axis": {
+      "x": -0.43,
+      "y": 7.62,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": -0.15,
+      "acc_z": -0.94
+    }
+  },
+  null,
+  {
+    "id": 97,
+    "langitude": 17.31,
+    "longitude": 32.5,
+    "temperature": 33.03,
+    "pressure": 951.99,
+    "ct": 62.65,
+    "ppm": 739.83,
+    "altitude": 462.5,
+    "axis": {
+      "x": null,
+      "y": -2.06,
+      "z": 9.01
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": -0.38,
+      "acc_z": 0.84
+    }
+  },
+  null,
+  null,
+  null,
+  {
+    "id": 101,
+    "langitude": 15.61,
+    "longitude": 34.95,
+    "temperature": 32.06,
+    "pressure": 993.77,
+    "ct": 20.84,
+    "ppm": 744.99,
+    "altitude": 202.54,
+    "axis": {
+      "x": -8.9,
+      "y": null,
+      "z": 1.72
+    },
+    "rotation": {
+      "acc_x": 0.62,
+      "acc_y": 0.58,
+      "acc_z": 0.11
+    }
+  },
+  {
+    "id": 102,
+    "langitude": 15.64,
+    "longitude": 35.46,
+    "temperature": 29.29,
+    "pressure": null,
+    "ct": 86.14,
+    "ppm": 605.73,
+    "altitude": 266.71,
+    "axis": {
+      "x": null,
+      "y": 8.36,
+      "z": -6.06
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": 0.29,
+      "acc_z": -0.28
+    }
+  },
+  {
+    "id": 103,
+    "langitude": 10.5,
+    "longitude": 31.5,
+    "temperature": 29.1,
+    "pressure": 1024.71,
+    "ct": null,
+    "ppm": 357.54,
+    "altitude": 111.46,
+    "axis": {
+      "x": -0.27,
+      "y": -5.17,
+      "z": 4.13
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": -0.53,
+      "acc_z": null
+    }
+  },
+  {
+    "id": 104,
+    "langitude": 15.69,
+    "longitude": 39.81,
+    "temperature": 27.65,
+    "pressure": null,
+    "ct": 66.97,
+    "ppm": 785.2,
+    "altitude": 231.58,
+    "axis": {
+      "x": -0.33,
+      "y": -6.68,
+      "z": -2.51
+    },
+    "rotation": {
+      "acc_x": -0.74,
+      "acc_y": null,
+      "acc_z": -0.2
+    }
+  },
+  {
+    "id": 105,
+    "langitude": 12.71,
+    "longitude": 35.77,
+    "temperature": 31.24,
+    "pressure": 989.78,
+    "ct": 16.08,
+    "ppm": 302.11,
+    "altitude": 443.04,
+    "axis": {
+      "x": -6.76,
+      "y": 6.67,
+      "z": -8.45
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": null,
+      "acc_z": null
+    }
+  },
+  null,
+  null,
+  {
+    "id": 108,
+    "langitude": 10.58,
+    "longitude": null,
+    "temperature": null,
+    "pressure": 1020.32,
+    "ct": 99.69,
+    "ppm": 354.02,
+    "altitude": 415.97,
+    "axis": {
+      "x": -1.06,
+      "y": -5.28,
+      "z": -7.58
+    },
+    "rotation": {
+      "acc_x": 0.06,
+      "acc_y": 0.13,
+      "acc_z": 0.21
+    }
+  },
+  {
+    "id": 109,
+    "langitude": 11.28,
+    "longitude": 37.37,
+    "temperature": null,
+    "pressure": 1036.27,
+    "ct": 95.55,
+    "ppm": null,
+    "altitude": 450.16,
+    "axis": {
+      "x": -0.25,
+      "y": -1.31,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": 0.73,
+      "acc_y": -0.54,
+      "acc_z": 0.22
+    }
+  },
+  {
+    "id": 110,
+    "langitude": 16.98,
+    "longitude": 30.57,
+    "temperature": 31.7,
+    "pressure": 1019.61,
+    "ct": 48.59,
+    "ppm": 594.58,
+    "altitude": 161.76,
+    "axis": {
+      "x": null,
+      "y": 0.83,
+      "z": -1.07
+    },
+    "rotation": {
+      "acc_x": -0.17,
+      "acc_y": -0.32,
+      "acc_z": null
+    }
+  },
+  null,
+  null,
+  {
+    "id": 113,
+    "langitude": 12.3,
+    "longitude": null,
+    "temperature": 29.85,
+    "pressure": 1014.82,
+    "ct": 22.52,
+    "ppm": 364.67,
+    "altitude": 345.1,
+    "axis": {
+      "x": -0.3,
+      "y": 6.07,
+      "z": -4.05
+    },
+    "rotation": {
+      "acc_x": 0.91,
+      "acc_y": null,
+      "acc_z": null
+    }
+  },
+  {
+    "id": 114,
+    "langitude": null,
+    "longitude": null,
+    "temperature": 35.98,
+    "pressure": 1022.08,
+    "ct": 91.63,
+    "ppm": null,
+    "altitude": 322.62,
+    "axis": {
+      "x": -8.62,
+      "y": 9.9,
+      "z": -3.84
+    },
+    "rotation": {
+      "acc_x": -0.66,
+      "acc_y": 0.08,
+      "acc_z": -0.04
+    }
+  },
+  {
+    "id": 115,
+    "langitude": null,
+    "longitude": 30.26,
+    "temperature": 28.89,
+    "pressure": 971.2,
+    "ct": null,
+    "ppm": 796.66,
+    "altitude": 118.52,
+    "axis": {
+      "x": 7.91,
+      "y": 1.86,
+      "z": 5.73
+    },
+    "rotation": {
+      "acc_x": -0.79,
+      "acc_y": 0.72,
+      "acc_z": null
+    }
+  },
+  {
+    "id": 116,
+    "langitude": 17.7,
+    "longitude": 33.4,
+    "temperature": 23.97,
+    "pressure": 992.43,
+    "ct": 63.23,
+    "ppm": 388.1,
+    "altitude": 299.09,
+    "axis": {
+      "x": -6.79,
+      "y": -7.42,
+      "z": -3.46
+    },
+    "rotation": {
+      "acc_x": 0.69,
+      "acc_y": 0.82,
+      "acc_z": null
+    }
+  },
+  null,
+  {
+    "id": 118,
+    "langitude": 14.63,
+    "longitude": 35.07,
+    "temperature": 37.33,
+    "pressure": 1026.11,
+    "ct": 79.99,
+    "ppm": 693.16,
+    "altitude": null,
+    "axis": {
+      "x": 6.58,
+      "y": null,
+      "z": 3.13
+    },
+    "rotation": {
+      "acc_x": -0.81,
+      "acc_y": -0.52,
+      "acc_z": 0.56
+    }
+  },
+  {
+    "id": 119,
+    "langitude": 10.57,
+    "longitude": 30.62,
+    "temperature": 28.23,
+    "pressure": 990.83,
+    "ct": null,
+    "ppm": null,
+    "altitude": 349.62,
+    "axis": {
+      "x": 1.06,
+      "y": -3.67,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": -0.67,
+      "acc_y": 0.38,
+      "acc_z": 0.52
+    }
+  },
+  {
+    "id": 120,
+    "langitude": null,
+    "longitude": 37.01,
+    "temperature": 30.49,
+    "pressure": null,
+    "ct": 15.5,
+    "ppm": 648.87,
+    "altitude": 295.6,
+    "axis": {
+      "x": 9.99,
+      "y": -7.45,
+      "z": -2.57
+    },
+    "rotation": {
+      "acc_x": 0.79,
+      "acc_y": -0.93,
+      "acc_z": -0.93
+    }
+  },
+  {
+    "id": 121,
+    "langitude": 18.04,
+    "longitude": null,
+    "temperature": 31.18,
+    "pressure": 1044.13,
+    "ct": 9.99,
+    "ppm": 649.62,
+    "altitude": 127.84,
+    "axis": {
+      "x": 5.88,
+      "y": -3.18,
+      "z": -8.7
+    },
+    "rotation": {
+      "acc_x": 0.78,
+      "acc_y": 0.34,
+      "acc_z": -0.29
+    }
+  },
+  {
+    "id": 122,
+    "langitude": 18.49,
+    "longitude": 35.02,
+    "temperature": 35.46,
+    "pressure": 1033.85,
+    "ct": null,
+    "ppm": 774.92,
+    "altitude": 469.32,
+    "axis": {
+      "x": 9.95,
+      "y": 2.84,
+      "z": -1.53
+    },
+    "rotation": {
+      "acc_x": 0.89,
+      "acc_y": 0.24,
+      "acc_z": 0.02
+    }
+  },
+  {
+    "id": 123,
+    "langitude": 19.06,
+    "longitude": 34.82,
+    "temperature": 37.13,
+    "pressure": null,
+    "ct": 39.09,
+    "ppm": 604.79,
+    "altitude": 415.2,
+    "axis": {
+      "x": 2.05,
+      "y": -9.1,
+      "z": -2.74
+    },
+    "rotation": {
+      "acc_x": 0.06,
+      "acc_y": 0.63,
+      "acc_z": null
+    }
+  },
+  null,
+  null,
+  {
+    "id": 126,
+    "langitude": null,
+    "longitude": 31.45,
+    "temperature": 34.58,
+    "pressure": 997.7,
+    "ct": 2.21,
+    "ppm": 703.61,
+    "altitude": 452.44,
+    "axis": {
+      "x": 2.53,
+      "y": -3.78,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": 0.2,
+      "acc_y": -0.97,
+      "acc_z": 0.3
+    }
+  },
+  {
+    "id": 127,
+    "langitude": null,
+    "longitude": null,
+    "temperature": 38.5,
+    "pressure": 977.11,
+    "ct": 2.29,
+    "ppm": 507.13,
+    "altitude": 324.45,
+    "axis": {
+      "x": -3.39,
+      "y": 4.25,
+      "z": 6.6
+    },
+    "rotation": {
+      "acc_x": 0.84,
+      "acc_y": null,
+      "acc_z": 0.19
+    }
+  },
+  {
+    "id": 128,
+    "langitude": 19.02,
+    "longitude": 36.96,
+    "temperature": 24.41,
+    "pressure": 1018.52,
+    "ct": 56.8,
+    "ppm": null,
+    "altitude": 289.81,
+    "axis": {
+      "x": -9.18,
+      "y": -5.38,
+      "z": -2.25
+    },
+    "rotation": {
+      "acc_x": 0.36,
+      "acc_y": 0.54,
+      "acc_z": null
+    }
+  },
+  {
+    "id": 129,
+    "langitude": 18.79,
+    "longitude": 31.61,
+    "temperature": 24.87,
+    "pressure": null,
+    "ct": 13.89,
+    "ppm": 347.53,
+    "altitude": 497.03,
+    "axis": {
+      "x": -9.25,
+      "y": -8.8,
+      "z": 4.08
+    },
+    "rotation": {
+      "acc_x": 0.24,
+      "acc_y": 0.29,
+      "acc_z": 0.68
+    }
+  },
+  null,
+  {
+    "id": 131,
+    "langitude": 11.66,
+    "longitude": 38.38,
+    "temperature": 28.87,
+    "pressure": 993.16,
+    "ct": 54.02,
+    "ppm": 613.88,
+    "altitude": 421.34,
+    "axis": {
+      "x": null,
+      "y": 3.79,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": -0.77,
+      "acc_z": -0.33
+    }
+  },
+  {
+    "id": 132,
+    "langitude": 14.33,
+    "longitude": 33.43,
+    "temperature": 20.26,
+    "pressure": 978.45,
+    "ct": 8.95,
+    "ppm": 461.38,
+    "altitude": 153.11,
+    "axis": {
+      "x": -3.52,
+      "y": 9.35,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": 0.38,
+      "acc_y": -0.91,
+      "acc_z": -0.18
+    }
+  },
+  {
+    "id": 133,
+    "langitude": 15.36,
+    "longitude": 33.07,
+    "temperature": 35.82,
+    "pressure": 1049.65,
+    "ct": 2.98,
+    "ppm": 660.07,
+    "altitude": 458.88,
+    "axis": {
+      "x": null,
+      "y": -7.31,
+      "z": -8.77
+    },
+    "rotation": {
+      "acc_x": -0.58,
+      "acc_y": null,
+      "acc_z": 0.37
+    }
+  },
+  {
+    "id": 134,
+    "langitude": 17.17,
+    "longitude": 33.33,
+    "temperature": 36.67,
+    "pressure": 1022.27,
+    "ct": 36.61,
+    "ppm": 526.13,
+    "altitude": null,
+    "axis": {
+      "x": null,
+      "y": 6.8,
+      "z": -4.25
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": -0.88,
+      "acc_z": 0.92
+    }
+  },
+  null,
+  null,
+  {
+    "id": 137,
+    "langitude": 19.91,
+    "longitude": 31.12,
+    "temperature": 34.4,
+    "pressure": 1027.15,
+    "ct": 46.6,
+    "ppm": null,
+    "altitude": 119.75,
+    "axis": {
+      "x": -0.94,
+      "y": 0.13,
+      "z": 5.33
+    },
+    "rotation": {
+      "acc_x": 0.96,
+      "acc_y": null,
+      "acc_z": null
+    }
+  },
+  null,
+  {
+    "id": 139,
+    "langitude": 19.48,
+    "longitude": 33.89,
+    "temperature": null,
+    "pressure": 981.41,
+    "ct": 26.6,
+    "ppm": null,
+    "altitude": 106.95,
+    "axis": {
+      "x": null,
+      "y": -4.36,
+      "z": 4.65
+    },
+    "rotation": {
+      "acc_x": -0.09,
+      "acc_y": -0.31,
+      "acc_z": -0.27
+    }
+  },
+  {
+    "id": 140,
+    "langitude": 15.22,
+    "longitude": null,
+    "temperature": 25.57,
+    "pressure": 1049.32,
+    "ct": 10.9,
+    "ppm": null,
+    "altitude": 466.96,
+    "axis": {
+      "x": -6.71,
+      "y": 3.21,
+      "z": -6.22
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": 0.85,
+      "acc_z": -0.12
+    }
+  },
+  null,
+  {
+    "id": 142,
+    "langitude": 10.3,
+    "longitude": 31.67,
+    "temperature": 23.47,
+    "pressure": null,
+    "ct": 14.24,
+    "ppm": 502.9,
+    "altitude": 488.05,
+    "axis": {
+      "x": -7.19,
+      "y": -1.58,
+      "z": 6.61
+    },
+    "rotation": {
+      "acc_x": 0.97,
+      "acc_y": -0.98,
+      "acc_z": 0.29
+    }
+  },
+  null,
+  null,
+  {
+    "id": 145,
+    "langitude": 18.09,
+    "longitude": 37.12,
+    "temperature": 33.68,
+    "pressure": 999.3,
+    "ct": 15.84,
+    "ppm": 477.69,
+    "altitude": 282.29,
+    "axis": {
+      "x": 5.47,
+      "y": null,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": -0.81,
+      "acc_y": -0.71,
+      "acc_z": -0.02
+    }
+  },
+  {
+    "id": 146,
+    "langitude": 12.34,
+    "longitude": 39.94,
+    "temperature": 24.43,
+    "pressure": 987.41,
+    "ct": 38.69,
+    "ppm": 628.51,
+    "altitude": 479.06,
+    "axis": {
+      "x": null,
+      "y": 6.78,
+      "z": -6.51
+    },
+    "rotation": {
+      "acc_x": -0.78,
+      "acc_y": 0.54,
+      "acc_z": 0.3
+    }
+  },
+  {
+    "id": 147,
+    "langitude": null,
+    "longitude": 30.75,
+    "temperature": 25.81,
+    "pressure": 953.38,
+    "ct": 76.45,
+    "ppm": 433.8,
+    "altitude": null,
+    "axis": {
+      "x": -9.34,
+      "y": 9.3,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": -0.46,
+      "acc_y": 0.55,
+      "acc_z": 0.8
+    }
+  },
+  null,
+  null,
+  {
+    "id": 150,
+    "langitude": 16.6,
+    "longitude": null,
+    "temperature": 31.84,
+    "pressure": 1004.63,
+    "ct": 5.71,
+    "ppm": 477.66,
+    "altitude": 469.68,
+    "axis": {
+      "x": -2.34,
+      "y": -1.03,
+      "z": -3.87
+    },
+    "rotation": {
+      "acc_x": 0.7,
+      "acc_y": 0.91,
+      "acc_z": null
+    }
+  },
+  {
+    "id": 151,
+    "langitude": 12.37,
+    "longitude": 38.73,
+    "temperature": null,
+    "pressure": 969.72,
+    "ct": 29.47,
+    "ppm": 335.1,
+    "altitude": 233.53,
+    "axis": {
+      "x": -0.28,
+      "y": -2.36,
+      "z": 1.38
+    },
+    "rotation": {
+      "acc_x": 0.12,
+      "acc_y": null,
+      "acc_z": 0.12
+    }
+  },
+  null,
+  {
+    "id": 153,
+    "langitude": 15.65,
+    "longitude": null,
+    "temperature": 38.73,
+    "pressure": 997.41,
+    "ct": null,
+    "ppm": 367.92,
+    "altitude": null,
+    "axis": {
+      "x": -3.79,
+      "y": 4.98,
+      "z": -2.3
+    },
+    "rotation": {
+      "acc_x": -0.65,
+      "acc_y": 0.69,
+      "acc_z": 0.2
+    }
+  },
+  {
+    "id": 154,
+    "langitude": 15.5,
+    "longitude": null,
+    "temperature": 37.9,
+    "pressure": 969.47,
+    "ct": 26.63,
+    "ppm": 717.5,
+    "altitude": 263.51,
+    "axis": {
+      "x": -7.03,
+      "y": -4.54,
+      "z": -2.14
+    },
+    "rotation": {
+      "acc_x": 0.27,
+      "acc_y": -0.83,
+      "acc_z": -0.53
+    }
+  },
+  {
+    "id": 155,
+    "langitude": 13.0,
+    "longitude": 37.17,
+    "temperature": 33.84,
+    "pressure": 964.1,
+    "ct": 93.08,
+    "ppm": null,
+    "altitude": 440.76,
+    "axis": {
+      "x": null,
+      "y": 1.64,
+      "z": -2.73
+    },
+    "rotation": {
+      "acc_x": -0.93,
+      "acc_y": -0.49,
+      "acc_z": 0.54
+    }
+  },
+  {
+    "id": 156,
+    "langitude": 16.62,
+    "longitude": 36.39,
+    "temperature": 35.95,
+    "pressure": 978.53,
+    "ct": null,
+    "ppm": 543.9,
+    "altitude": 379.37,
+    "axis": {
+      "x": 5.27,
+      "y": 4.57,
+      "z": -8.89
+    },
+    "rotation": {
+      "acc_x": 0.97,
+      "acc_y": -0.3,
+      "acc_z": -0.99
+    }
+  },
+  {
+    "id": 157,
+    "langitude": 10.51,
+    "longitude": 36.44,
+    "temperature": null,
+    "pressure": 968.56,
+    "ct": 51.01,
+    "ppm": 373.99,
+    "altitude": 458.15,
+    "axis": {
+      "x": -8.97,
+      "y": -0.26,
+      "z": 2.03
+    },
+    "rotation": {
+      "acc_x": 0.45,
+      "acc_y": 0.02,
+      "acc_z": 0.98
+    }
+  },
+  {
+    "id": 158,
+    "langitude": 10.46,
+    "longitude": 32.03,
+    "temperature": null,
+    "pressure": 997.79,
+    "ct": 96.34,
+    "ppm": null,
+    "altitude": null,
+    "axis": {
+      "x": -8.96,
+      "y": 5.73,
+      "z": 2.43
+    },
+    "rotation": {
+      "acc_x": -0.78,
+      "acc_y": 0.26,
+      "acc_z": 0.97
+    }
+  },
+  {
+    "id": 159,
+    "langitude": 12.06,
+    "longitude": 33.11,
+    "temperature": 33.2,
+    "pressure": null,
+    "ct": 35.34,
+    "ppm": null,
+    "altitude": 448.95,
+    "axis": {
+      "x": -3.79,
+      "y": 9.96,
+      "z": 5.17
+    },
+    "rotation": {
+      "acc_x": 0.2,
+      "acc_y": -0.9,
+      "acc_z": -0.16
+    }
+  },
+  {
+    "id": 160,
+    "langitude": 16.39,
+    "longitude": 31.83,
+    "temperature": 27.03,
+    "pressure": 996.24,
+    "ct": null,
+    "ppm": 713.9,
+    "altitude": 153.59,
+    "axis": {
+      "x": -3.09,
+      "y": 6.99,
+      "z": -7.52
+    },
+    "rotation": {
+      "acc_x": 0.73,
+      "acc_y": -0.23,
+      "acc_z": null
+    }
+  },
+  null,
+  {
+    "id": 162,
+    "langitude": 10.34,
+    "longitude": 35.34,
+    "temperature": null,
+    "pressure": 970.58,
+    "ct": 74.25,
+    "ppm": null,
+    "altitude": 410.38,
+    "axis": {
+      "x": 8.13,
+      "y": -0.15,
+      "z": -1.8
+    },
+    "rotation": {
+      "acc_x": 0.58,
+      "acc_y": 0.22,
+      "acc_z": -0.14
+    }
+  },
+  {
+    "id": 163,
+    "langitude": 13.21,
+    "longitude": 31.56,
+    "temperature": 29.62,
+    "pressure": 1019.28,
+    "ct": 90.01,
+    "ppm": 677.09,
+    "altitude": 496.08,
+    "axis": {
+      "x": null,
+      "y": 3.43,
+      "z": 3.37
+    },
+    "rotation": {
+      "acc_x": 0.91,
+      "acc_y": -0.78,
+      "acc_z": -0.23
+    }
+  },
+  {
+    "id": 164,
+    "langitude": 15.75,
+    "longitude": 34.75,
+    "temperature": 35.6,
+    "pressure": 1026.33,
+    "ct": 98.41,
+    "ppm": 759.32,
+    "altitude": 133.5,
+    "axis": {
+      "x": null,
+      "y": 3.82,
+      "z": 4.77
+    },
+    "rotation": {
+      "acc_x": -0.77,
+      "acc_y": null,
+      "acc_z": 0.83
+    }
+  },
+  {
+    "id": 165,
+    "langitude": null,
+    "longitude": 38.96,
+    "temperature": 29.88,
+    "pressure": 1005.3,
+    "ct": 66.63,
+    "ppm": 549.76,
+    "altitude": 358.07,
+    "axis": {
+      "x": -7.34,
+      "y": 8.02,
+      "z": 0.3
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": 0.67,
+      "acc_z": 0.24
+    }
+  },
+  {
+    "id": 166,
+    "langitude": 17.21,
+    "longitude": 33.44,
+    "temperature": 20.15,
+    "pressure": 983.3,
+    "ct": 55.5,
+    "ppm": 772.04,
+    "altitude": null,
+    "axis": {
+      "x": null,
+      "y": 9.11,
+      "z": -0.24
+    },
+    "rotation": {
+      "acc_x": 0.88,
+      "acc_y": 0.18,
+      "acc_z": 0.41
+    }
+  },
+  {
+    "id": 167,
+    "langitude": 14.18,
+    "longitude": 33.52,
+    "temperature": 30.91,
+    "pressure": 1031.06,
+    "ct": 2.55,
+    "ppm": null,
+    "altitude": 186.43,
+    "axis": {
+      "x": -6.19,
+      "y": null,
+      "z": 7.88
+    },
+    "rotation": {
+      "acc_x": 0.1,
+      "acc_y": -0.81,
+      "acc_z": -0.02
+    }
+  },
+  {
+    "id": 168,
+    "langitude": 19.88,
+    "longitude": 35.5,
+    "temperature": 39.62,
+    "pressure": null,
+    "ct": 82.19,
+    "ppm": null,
+    "altitude": 349.49,
+    "axis": {
+      "x": 1.42,
+      "y": 4.28,
+      "z": 8.8
+    },
+    "rotation": {
+      "acc_x": 0.61,
+      "acc_y": null,
+      "acc_z": -0.75
+    }
+  },
+  {
+    "id": 169,
+    "langitude": 13.6,
+    "longitude": 39.17,
+    "temperature": 32.3,
+    "pressure": 979.7,
+    "ct": 14.66,
+    "ppm": null,
+    "altitude": 490.34,
+    "axis": {
+      "x": 3.59,
+      "y": 2.92,
+      "z": -9.86
+    },
+    "rotation": {
+      "acc_x": 0.23,
+      "acc_y": -0.23,
+      "acc_z": -0.61
+    }
+  },
+  null,
+  {
+    "id": 171,
+    "langitude": null,
+    "longitude": 33.59,
+    "temperature": 34.63,
+    "pressure": 999.89,
+    "ct": 33.58,
+    "ppm": 497.01,
+    "altitude": 189.86,
+    "axis": {
+      "x": -1.63,
+      "y": -7.86,
+      "z": 6.19
+    },
+    "rotation": {
+      "acc_x": -0.96,
+      "acc_y": 0.84,
+      "acc_z": -0.13
+    }
+  },
+  null,
+  {
+    "id": 173,
+    "langitude": 13.28,
+    "longitude": 38.8,
+    "temperature": 23.73,
+    "pressure": 996.85,
+    "ct": null,
+    "ppm": null,
+    "altitude": 303.06,
+    "axis": {
+      "x": -9.32,
+      "y": -8.64,
+      "z": 4.68
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": 0.93,
+      "acc_z": -0.73
+    }
+  },
+  null,
+  {
+    "id": 175,
+    "langitude": null,
+    "longitude": 34.63,
+    "temperature": 28.37,
+    "pressure": 1048.76,
+    "ct": 66.37,
+    "ppm": 745.34,
+    "altitude": 492.21,
+    "axis": {
+      "x": 6.49,
+      "y": 1.86,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": -0.56,
+      "acc_y": -0.65,
+      "acc_z": 0.63
+    }
+  },
+  null,
+  {
+    "id": 177,
+    "langitude": 13.29,
+    "longitude": null,
+    "temperature": null,
+    "pressure": 1003.71,
+    "ct": 48.56,
+    "ppm": 780.72,
+    "altitude": 426.05,
+    "axis": {
+      "x": 2.77,
+      "y": -1.18,
+      "z": -3.49
+    },
+    "rotation": {
+      "acc_x": -0.11,
+      "acc_y": -0.01,
+      "acc_z": -0.02
+    }
+  },
+  {
+    "id": 178,
+    "langitude": 11.13,
+    "longitude": 32.64,
+    "temperature": 25.28,
+    "pressure": null,
+    "ct": 31.76,
+    "ppm": 429.77,
+    "altitude": 251.04,
+    "axis": {
+      "x": null,
+      "y": -4.16,
+      "z": -0.19
+    },
+    "rotation": {
+      "acc_x": -0.78,
+      "acc_y": -0.35,
+      "acc_z": null
+    }
+  },
+  {
+    "id": 179,
+    "langitude": 14.86,
+    "longitude": 30.19,
+    "temperature": 30.49,
+    "pressure": 984.09,
+    "ct": 3.47,
+    "ppm": null,
+    "altitude": 118.4,
+    "axis": {
+      "x": -5.38,
+      "y": -2.02,
+      "z": -3.8
+    },
+    "rotation": {
+      "acc_x": 0.97,
+      "acc_y": -0.75,
+      "acc_z": -0.28
+    }
+  },
+  {
+    "id": 180,
+    "langitude": null,
+    "longitude": 36.93,
+    "temperature": 39.48,
+    "pressure": 956.07,
+    "ct": 30.26,
+    "ppm": 389.44,
+    "altitude": 465.96,
+    "axis": {
+      "x": 7.39,
+      "y": -7.13,
+      "z": 8.35
+    },
+    "rotation": {
+      "acc_x": 0.23,
+      "acc_y": 0.9,
+      "acc_z": 0.27
+    }
+  },
+  {
+    "id": 181,
+    "langitude": 19.75,
+    "longitude": 32.96,
+    "temperature": null,
+    "pressure": 995.19,
+    "ct": 51.18,
+    "ppm": 535.34,
+    "altitude": 254.99,
+    "axis": {
+      "x": 1.26,
+      "y": -5.33,
+      "z": 7.27
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": 0.65,
+      "acc_z": -0.35
+    }
+  },
+  {
+    "id": 182,
+    "langitude": 19.51,
+    "longitude": 37.53,
+    "temperature": 27.37,
+    "pressure": 1004.75,
+    "ct": 20.47,
+    "ppm": 706.49,
+    "altitude": null,
+    "axis": {
+      "x": 4.74,
+      "y": null,
+      "z": -4.36
+    },
+    "rotation": {
+      "acc_x": -0.06,
+      "acc_y": 0.04,
+      "acc_z": 0.98
+    }
+  },
+  {
+    "id": 183,
+    "langitude": 13.14,
+    "longitude": 35.4,
+    "temperature": 26.38,
+    "pressure": 980.29,
+    "ct": 5.68,
+    "ppm": 380.17,
+    "altitude": 470.53,
+    "axis": {
+      "x": 5.11,
+      "y": 4.99,
+      "z": 4.31
+    },
+    "rotation": {
+      "acc_x": 0.94,
+      "acc_y": 0.12,
+      "acc_z": null
+    }
+  },
+  {
+    "id": 184,
+    "langitude": 17.47,
+    "longitude": 34.78,
+    "temperature": 24.73,
+    "pressure": 974.68,
+    "ct": 56.8,
+    "ppm": 402.25,
+    "altitude": 140.59,
+    "axis": {
+      "x": null,
+      "y": -4.46,
+      "z": 5.65
+    },
+    "rotation": {
+      "acc_x": -0.85,
+      "acc_y": -0.95,
+      "acc_z": 0.38
+    }
+  },
+  null,
+  {
+    "id": 186,
+    "langitude": 16.05,
+    "longitude": 31.26,
+    "temperature": null,
+    "pressure": 1032.5,
+    "ct": null,
+    "ppm": 301.22,
+    "altitude": 203.64,
+    "axis": {
+      "x": 4.06,
+      "y": -1.68,
+      "z": 1.3
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": 0.24,
+      "acc_z": -0.77
+    }
+  },
+  null,
+  null,
+  null,
+  {
+    "id": 190,
+    "langitude": 15.21,
+    "longitude": 32.84,
+    "temperature": 20.01,
+    "pressure": 991.08,
+    "ct": 49.31,
+    "ppm": null,
+    "altitude": 268.36,
+    "axis": {
+      "x": 7.91,
+      "y": -5.42,
+      "z": 0.5
+    },
+    "rotation": {
+      "acc_x": -0.76,
+      "acc_y": 0.64,
+      "acc_z": -0.03
+    }
+  },
+  {
+    "id": 191,
+    "langitude": 16.34,
+    "longitude": 34.06,
+    "temperature": 30.4,
+    "pressure": 984.7,
+    "ct": 57.82,
+    "ppm": 403.74,
+    "altitude": 379.8,
+    "axis": {
+      "x": -8.83,
+      "y": -3.48,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": -0.74,
+      "acc_y": 0.78,
+      "acc_z": 0.65
+    }
+  },
+  {
+    "id": 192,
+    "langitude": null,
+    "longitude": 37.48,
+    "temperature": 21.64,
+    "pressure": null,
+    "ct": 7.34,
+    "ppm": null,
+    "altitude": 285.69,
+    "axis": {
+      "x": -4.54,
+      "y": -9.37,
+      "z": -5.69
+    },
+    "rotation": {
+      "acc_x": 0.32,
+      "acc_y": 0.99,
+      "acc_z": -0.01
+    }
+  },
+  {
+    "id": 193,
+    "langitude": 18.54,
+    "longitude": 30.33,
+    "temperature": 28.37,
+    "pressure": 958.21,
+    "ct": 52.65,
+    "ppm": 465.56,
+    "altitude": 334.22,
+    "axis": {
+      "x": 0.24,
+      "y": null,
+      "z": 4.98
+    },
+    "rotation": {
+      "acc_x": -0.03,
+      "acc_y": -0.13,
+      "acc_z": -0.14
+    }
+  },
+  {
+    "id": 194,
+    "langitude": 11.84,
+    "longitude": 32.28,
+    "temperature": 26.43,
+    "pressure": 1035.33,
+    "ct": 78.86,
+    "ppm": 316.87,
+    "altitude": 112.02,
+    "axis": {
+      "x": null,
+      "y": 6.89,
+      "z": null
+    },
+    "rotation": {
+      "acc_x": 0.49,
+      "acc_y": -0.88,
+      "acc_z": -0.95
+    }
+  },
+  {
+    "id": 195,
+    "langitude": 12.87,
+    "longitude": 33.01,
+    "temperature": 30.78,
+    "pressure": 989.45,
+    "ct": 75.1,
+    "ppm": null,
+    "altitude": 150.06,
+    "axis": {
+      "x": 5.58,
+      "y": null,
+      "z": -7.09
+    },
+    "rotation": {
+      "acc_x": -0.59,
+      "acc_y": null,
+      "acc_z": 0.39
+    }
+  },
+  {
+    "id": 196,
+    "langitude": 17.33,
+    "longitude": null,
+    "temperature": 34.89,
+    "pressure": 988.46,
+    "ct": 97.27,
+    "ppm": 324.1,
+    "altitude": 183.54,
+    "axis": {
+      "x": -5.13,
+      "y": null,
+      "z": -6.69
+    },
+    "rotation": {
+      "acc_x": null,
+      "acc_y": -0.5,
+      "acc_z": 0.08
+    }
+  },
+  null,
+  {
+    "id": 198,
+    "langitude": 13.52,
+    "longitude": null,
+    "temperature": 34.42,
+    "pressure": 1045.19,
+    "ct": 79.5,
+    "ppm": 699.61,
+    "altitude": 447.93,
+    "axis": {
+      "x": 4.3,
+      "y": -5.23,
+      "z": -2.5
+    },
+    "rotation": {
+      "acc_x": -0.3,
+      "acc_y": 0.17,
+      "acc_z": 0.23
+    }
+  },
+  {
+    "id": 199,
+    "langitude": 11.16,
+    "longitude": 35.68,
+    "temperature": 35.44,
+    "pressure": null,
+    "ct": null,
+    "ppm": null,
+    "altitude": 160.49,
+    "axis": {
+      "x": -6.57,
+      "y": 4.24,
+      "z": 5.55
+    },
+    "rotation": {
+      "acc_x": -0.57,
+      "acc_y": 0.09,
+      "acc_z": -0.16
+    }
+  },
+  null
+]
